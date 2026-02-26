@@ -1,0 +1,19 @@
+# Python cache and virtual env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# App data
+data/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
